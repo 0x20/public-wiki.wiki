@@ -1,3 +1,7 @@
+# Upcoming events
+
+- [Newline 2016](https://0x20.be/newline/2016/)
+
 #  Active projects
 
  - [Revbank](https://github.com/0x20/revbankwhitespace)
